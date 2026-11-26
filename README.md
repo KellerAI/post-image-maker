@@ -17,6 +17,8 @@ Turns a pasted post into an image for X or LinkedIn, in a look you pick with a s
 
 ## Install
 
+Install lines pin the release payload commit. It holds every file the plugin loads; the `v0.1.0` tag adds only this pin to the README and the changelog.
+
 Hermes Agent:
 
 ```bash
@@ -24,9 +26,18 @@ hermes plugins install KellerAI/post-image-maker --ref <release-sha> --no-enable
 hermes plugins enable post-image-maker
 ```
 
-Portable packages stay disabled until you enable them. Once enabled, the skills appear as `post-image-maker:get-started` and `post-image-maker:make-image`.
+Portable packages stay disabled until you enable them, and enabling takes effect on your next session. Hermes namespaces portable skills by plugin. On Hermes 0.22 they load as `agent-plugin-post-image-maker-fdb55a40:get-started`, `agent-plugin-post-image-maker-fdb55a40:make-image`.
 
-OpenAI Codex or the ChatGPT desktop app: this repository ships a marketplace file at `.agents/plugins/marketplace.json`. Add the repository as a plugin marketplace and install `post-image-maker`.
+OpenAI Codex:
+
+```bash
+codex plugin marketplace add KellerAI/post-image-maker --ref <release-sha>
+codex plugin add post-image-maker@kellerai-post-image-maker
+```
+
+`codex plugin add` enables the plugin when it installs it. `codex plugin remove post-image-maker@kellerai-post-image-maker` uninstalls it and keeps the marketplace. Skills load in Codex as `post-image-maker:get-started`, `post-image-maker:make-image`. The ChatGPT desktop app reads the same `.agents/plugins/marketplace.json` format according to OpenAI's plugin documentation; it has not been tested separately here.
+
+Tested on 2026-11-26 with Hermes Agent 0.22.0 and Codex 0.166.0: pinned install, `hermes plugins validate` and `doctor`, and the Codex marketplace listing. Skill loading and enable/disable were verified on the sibling plugin `weekly-bot-upgrade-reviewer`, which has the same package layout; they were not repeated here.
 
 ## Skills
 
