@@ -22,7 +22,7 @@ Install lines pin the release payload commit. It holds every file the plugin loa
 Hermes Agent:
 
 ```bash
-hermes plugins install KellerAI/post-image-maker --ref <release-sha> --no-enable
+hermes plugins install KellerAI/post-image-maker --ref 167a7c922add29688d59da299f1c5aae83169ac0 --no-enable
 hermes plugins enable post-image-maker
 ```
 
@@ -31,7 +31,7 @@ Portable packages stay disabled until you enable them, and enabling takes effect
 OpenAI Codex:
 
 ```bash
-codex plugin marketplace add KellerAI/post-image-maker --ref <release-sha>
+codex plugin marketplace add KellerAI/post-image-maker --ref 167a7c922add29688d59da299f1c5aae83169ac0
 codex plugin add post-image-maker@kellerai-post-image-maker
 ```
 
