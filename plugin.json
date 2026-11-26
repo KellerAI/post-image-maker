@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "post-image-maker",
+  "version": "0.1.0",
+  "description": "Four image options for every post you paste. Turns a pasted post into an image for X or LinkedIn, in a look you pick with a short style quiz: four style options, a labeled contact sheet and a recommended pick. Skills only; no tools, hooks, scripts or telemetry.",
+  "author": {
+    "name": "KellerAI",
+    "url": "https://kellerai.io"
+  },
+  "homepage": "https://kellerai.io",
+  "repository": "https://github.com/KellerAI/post-image-maker",
+  "license": "Apache-2.0",
+  "keywords": [
+    "images",
+    "social",
+    "design",
+    "linkedin",
+    "x"
+  ]
+}
