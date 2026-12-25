@@ -13,7 +13,7 @@ Agent: Post type: personal story. On-image text: "I shipped it too early. Here i
 
 Illustrative transcript, not a recorded run. A recorded demo replaces it before the first release.
 
-Turns a pasted post into an image for X or LinkedIn, in a look you pick with a short style quiz: four style options, a labeled contact sheet and a recommended pick. Portable Agent Plugins 1.0 package for Hermes Agent and for OpenAI Codex and the ChatGPT desktop app: one `plugin.json` and 2 skills.
+Turns a pasted post into an image for X or LinkedIn, in a look you pick with a short style quiz: four style options, a labeled contact sheet and a recommended pick. Portable Agent Plugins 1.0 package for Hermes Agent and for OpenAI Codex and the ChatGPT desktop app: a root `plugin.json` and two skills. The Claude Directory manifest is in `.claude-plugin/plugin.json`.
 
 ## Install
 
@@ -63,6 +63,13 @@ Tested on 2026-11-26 with Hermes Agent 0.22.0 and Codex 0.166.0: pinned install,
 - No network calls of its own and no telemetry.
 - Model calls are your host's own; the plugin adds none.
 - Skills only: no tools, hooks, MCP servers, scripts, compiled binaries, stored credentials or telemetry.
+
+## Privacy, Support, and Claude Directory
+
+Post Image Maker complies with [Anthropic Software Directory Policy Section 1.E](https://support.claude.com/en/articles/13145358-anthropic-software-directory-policy). This skills-only plugin runs locally inside your assistant, makes zero network calls to KellerAI servers, and collects zero conversation or prompt data. Your assistant and its image-generation tool handle requests under their own privacy policies.
+
+- [Support](https://kellerai.io/contact)
+- [Privacy Policy](https://kellerai.io/privacy)
 
 ## Honest limits
 

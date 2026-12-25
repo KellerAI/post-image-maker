@@ -1,0 +1,20 @@
+{
+  "name": "post-image-maker",
+  "version": "0.1.0",
+  "description": "Generate and critique crisp, on-brand social post visuals and image options for LinkedIn and X.",
+  "author": {
+    "name": "Keller AI, Inc."
+  },
+  "homepage": "https://github.com/KellerAI/post-image-maker",
+  "repository": "https://github.com/KellerAI/post-image-maker",
+  "privacyPolicyUrl": "https://kellerai.io/privacy",
+  "supportUrl": "https://kellerai.io/contact",
+  "license": "Apache-2.0",
+  "keywords": [
+    "images",
+    "social",
+    "linkedin",
+    "design",
+    "skills"
+  ]
+}
